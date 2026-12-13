@@ -49,7 +49,7 @@ table:not(.full) tbody tr:first-child td{background:var(--sea2)}.full tbody tr:n
 .reserve{background:var(--sea2)}
 footer{padding:26px 0 40px;font-size:14px;color:var(--mut)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-size:12px}.stack td:empty{display:none}.gal{height:200px}}
-pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;font:15px/1.5 Manrope,sans-serif}button#cp{min-height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--sea);color:#fff;font:600 15px Manrope,sans-serif;cursor:pointer}h3{margin:22px 0 8px}details.revs{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}details.revs summary{cursor:pointer;font-weight:700;font-size:17px;min-height:32px}.rv{padding-inline-start:18px}.rv li{margin:10px 0;max-width:75ch}.revs h4{margin:16px 0 4px;color:var(--mut);font-size:14px}</style>
+pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;font:15px/1.5 Manrope,sans-serif}button#cp{min-height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--sea);color:#fff;font:600 15px Manrope,sans-serif;cursor:pointer}h3{margin:22px 0 8px}details.revs{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}details.revs summary{cursor:pointer;font-weight:700;font-size:17px;min-height:32px}.rv{padding-inline-start:18px}.rv li{margin:10px 0;max-width:75ch}.revs h4{margin:16px 0 4px;color:var(--mut);font-size:14px}.status{background:var(--sea2)}.neg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin:14px 0}.neg>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.neg h3{margin:0 0 4px;font-size:19px}.neg ul{margin:6px 0 0;padding-inline-start:18px}.neg li{margin:3px 0}.st{margin:0;font-weight:700}.st.ok{color:var(--ok)}.st.wait{color:var(--acc)}</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -62,6 +62,16 @@ pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);bor
 <span><b>Airbnb + Booking</b>проверено 13.12.2026</span>
 </div>
 </div></header>
+<section class="status"><div class="wrap">
+<h2>Статус переговоров на 13.12, 15:40</h2>
+<p class="note">13.12 в 15:09–15:12 всем троим ушло одинаковое письмо: семья 2+2, просим уложиться примерно в $800 за весь срок и прислать реалистичное предложение.</p>
+<div class="neg">
+<div><h3>1. Farades House</h3><p class="st wait">Ждём ответа</p><ul><li>Письмо Ahmed на Airbnb: 15:09</li><li>Пока не ответил</li><li>Под нашим аккаунтом цена уже <b>$835</b> за 21.12–05.01 (без входа было $982)</li><li>Ночь 20.12 — отдельно</li></ul></div>
+<div><h3>2. Дом с бассейном</h3><p class="st ok">Есть предложение: $887</p><ul><li>Abdou ответил через 5 минут: готов на $900, в спецпредложении выставил <b>$887</b> за все 16 ночей (было $985)</li><li>Предложение действует <b>до 14.12, 14:24</b></li><li>На вопрос, кто на месте в Дахабе при поломке, не ответил</li><li>В предложении указаны «4 взрослых» вместо 2+2</li></ul></div>
+<div><h3>3. Palmwood Amber</h3><p class="st wait">Цену не назвал</p><ul><li>Kareem ответил в WhatsApp голосом и текстом</li><li>Amber свободен 21.12–03.01; на 03–07.01 чужая бронь</li><li>Готов переселить тех гостей и открыть <b>21.12–05.01</b>, но сначала хочет наше подтверждение</li><li>Про скидку: сезон пиковый, уступит немного</li><li>Мы ответили, что обсудим и вернёмся сегодня</li></ul></div>
+</div>
+<p><b>Следующий шаг:</b> у Карима сначала узнать итоговую сумму за 21.12–05.01, только потом подтверждать. У Abdou до завтра 14:24 уточнить, кто на месте, и решить по $887. Ждём ответа Ahmed.</p>
+</div></section>
 
 <section><div class="wrap">
 <h2>Сравнение</h2>
